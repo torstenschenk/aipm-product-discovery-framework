@@ -1,7 +1,7 @@
 # AIPM Bootcamp - Day 2: AI-Powered Discovery Framework
 
 ## 🎯 Goal
-Transform your Day 1 business assumptions into validated market insights using AI-powered discovery in just 36 minutes of focused work.
+Transform your Day 1 business assumptions into validated market insights using AI-powered discovery in less than 40 minutes of focused work.
 
 ## 📋 Framework Overview
 **Total Time**: 40 minutes of individual AI work + team synthesis
