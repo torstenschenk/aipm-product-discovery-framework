@@ -1,5 +1,7 @@
 # AIPM Bootcamp - Day 2: AI-Powered Discovery Framework
 
+!!! Do not make this material public !!!
+
 ## 🎯 Goal
 Transform your Day 1 business assumptions into validated market insights using AI-powered discovery in less than 40 minutes of focused work.
 
@@ -40,5 +42,3 @@ Transform your Day 1 business assumptions into validated market insights using A
 
 Start with `00-product-context-calibration.md`!
 
-These tutorial is part of [Zamina Ahmad](https://www.zamina.de/en)
- workshop on Product Discovery with GenAI.
